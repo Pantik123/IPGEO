@@ -1,0 +1,614 @@
+		<a href="/kved/01.11" class="sidemenu__item-link" data-sek="A">Компанії які вирощують зернові культури</a></li><li class="sidemenu__item">
+                <a href="/kved/01.12" class="sidemenu__item-link" data-sek="A">Вирощування рису</a></li><li class="sidemenu__item">
+                <a href="/kved/01.13" class="sidemenu__item-link" data-sek="A">Вирощування овочів і баштанних культур</a></li><li class="sidemenu__item">
+                <a href="/kved/01.14" class="sidemenu__item-link" data-sek="A">Вирощування цукрової тростини</a></li><li class="sidemenu__item">
+                <a href="/kved/01.15" class="sidemenu__item-link" data-sek="A">Вирощування тютюну</a></li><li class="sidemenu__item">
+                <a href="/kved/01.16" class="sidemenu__item-link" data-sek="A">Вирощування конопель культур</a></li><li class="sidemenu__item">
+                <a href="/kved/01.19" class="sidemenu__item-link" data-sek="A">Вирощування однорічних і дворічних культур</a></li><li class="sidemenu__item">
+                <a href="/kved/01.21" class="sidemenu__item-link" data-sek="A">вирощування винограду</a></li><li class="sidemenu__item">
+                <a href="/kved/01.22" class="sidemenu__item-link" data-sek="A">Вирощування тропічних і субтропічних фруктів</a></li><li class="sidemenu__item">
+                <a href="/kved/01.23" class="sidemenu__item-link" data-sek="A">Вирощування цитрусових</a></li><li class="sidemenu__item">
+                <a href="/kved/01.24" class="sidemenu__item-link" data-sek="A">Вирощування зерняткових і кісточкових фруктів</a></li><li class="sidemenu__item">
+                <a href="/kved/01.25" class="sidemenu__item-link" data-sek="A">Вирощування ягід, горіхів та інших фруктів</a></li><li class="sidemenu__item">
+                <a href="/kved/01.26" class="sidemenu__item-link" data-sek="A">Вирощування олійних плодів</a></li><li class="sidemenu__item">
+                <a href="/kved/01.27" class="sidemenu__item-link" data-sek="A">Вирощування культур для виробництва напоїв</a></li><li class="sidemenu__item">
+                <a href="/kved/01.28" class="sidemenu__item-link" data-sek="A">Вирощування пряних, ароматичних і лікарських культур</a></li><li class="sidemenu__item">
+                <a href="/kved/01.29" class="sidemenu__item-link" data-sek="A">Вирощування інших багаторічних культур</a></li><li class="sidemenu__item">
+                <a href="/kved/01.30" class="sidemenu__item-link" data-sek="A">Відтворення рослин</a></li><li class="sidemenu__item">
+                <a href="/kved/01.41" class="sidemenu__item-link" data-sek="A">Розведення великої рогатої худоби молочних порід</a></li><li class="sidemenu__item">
+                <a href="/kved/01.42" class="sidemenu__item-link" data-sek="A">Розведення іншої великої рогатої худоби та буйволів</a></li><li class="sidemenu__item">
+                <a href="/kved/01.43" class="sidemenu__item-link" data-sek="A">Розведення коней</a></li><li class="sidemenu__item">
+                <a href="/kved/01.44" class="sidemenu__item-link" data-sek="A">Розведення верблюдів та інших тварин родини верблюжої</a></li><li class="sidemenu__item">
+                <a href="/kved/01.45" class="sidemenu__item-link" data-sek="A">Розведення овець і кіз</a></li><li class="sidemenu__item">
+                <a href="/kved/01.46" class="sidemenu__item-link" data-sek="A">Розведення свиней</a></li><li class="sidemenu__item">
+                <a href="/kved/01.47" class="sidemenu__item-link" data-sek="A">Розведення домашньої птиці</a></li><li class="sidemenu__item">
+                <a href="/kved/01.49" class="sidemenu__item-link" data-sek="A">Розведення інших тварин</a></li><li class="sidemenu__item">
+                <a href="/kved/01.50" class="sidemenu__item-link" data-sek="A">Змішане сільське господарство</a></li><li class="sidemenu__item">
+                <a href="/kved/01.61" class="sidemenu__item-link" data-sek="A">Допоміжна діяльність у рослинництві</a></li><li class="sidemenu__item">
+                <a href="/kved/01.62" class="sidemenu__item-link" data-sek="A">Допоміжна діяльність у тваринництві</a></li><li class="sidemenu__item">
+                <a href="/kved/01.63" class="sidemenu__item-link" data-sek="A">Післяурожайна діяльність</a></li><li class="sidemenu__item">
+                <a href="/kved/01.64" class="sidemenu__item-link" data-sek="A">Обробка насіння для відтворення</a></li><li class="sidemenu__item">
+                <a href="/kved/01.70" class="sidemenu__item-link" data-sek="A">Полювання, вилов тварин і надання пов’язаних з ними послуг</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="02">Лісове господарство та лісозаготівлі</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/02.10" class="sidemenu__item-link" data-sek="A">Лісівництво та інша діяльність у лісовому господарстві</a></li><li class="sidemenu__item">
+                <a href="/kved/02.20" class="sidemenu__item-link" data-sek="A">Лісозаготівлі</a></li><li class="sidemenu__item">
+                <a href="/kved/02.30" class="sidemenu__item-link" data-sek="A">Збір дикорослих недеревних продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/02.40" class="sidemenu__item-link" data-sek="A">Надання допоміжних послуг у лісовому господарстві</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="03">Рибне господарство</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/03.11" class="sidemenu__item-link" data-sek="A">Морське рибальство</a></li><li class="sidemenu__item">
+                <a href="/kved/03.12" class="sidemenu__item-link" data-sek="A">Прісноводне рибальство</a></li><li class="sidemenu__item">
+                <a href="/kved/03.21" class="sidemenu__item-link" data-sek="A">Морське рибництво</a></li><li class="sidemenu__item">
+                <a href="/kved/03.22" class="sidemenu__item-link" data-sek="A">Прісноводне рибництво</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="B"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_dob-prom"></use></svg>Добувна промисловість </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="05">Добування кам’яного та бурого вугілля</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/05.10" class="sidemenu__item-link" data-sek="B">Видобуток кам’яного вугілля</a></li><li class="sidemenu__item">
+                <a href="/kved/05.20" class="sidemenu__item-link" data-sek="B">Видобуток бурого вугілля</a></li></ul></li><li class="sidemenu__item"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="06">Добування сирої нафти та природного газу</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/06.10" class="sidemenu__item-link" data-sek="B">Видобуток сирої нафти</a></li><li class="sidemenu__item">
+                <a href="/kved/06.20" class="sidemenu__item-link" data-sek="B">Видобуток природного газу</a></li></ul></li><li class="sidemenu__item"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="07">Добування металевих руд</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/07.10" class="sidemenu__item-link" data-sek="B">Видобуток залізних руд</a></li><li class="sidemenu__item">
+                <a href="/kved/07.21" class="sidemenu__item-link" data-sek="B">Видобуток уранових і торієвих руд</a></li><li class="sidemenu__item">
+                <a href="/kved/07.29" class="sidemenu__item-link" data-sek="B">Видобуток руд інших кольорових металів</a></li></ul></li><li class="sidemenu__item"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="08">Добування інших корисних копалин та розроблення кар’єрів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/08.11" class="sidemenu__item-link" data-sek="B">Добування декоративного та будівельного каменю, вапняку, гіпсу, крейди та глинистого сланцю</a></li><li class="sidemenu__item">
+                <a href="/kved/08.12" class="sidemenu__item-link" data-sek="B">Видобуток піску, гравію, глини і каоліну</a></li><li class="sidemenu__item">
+                <a href="/kved/08.91" class="sidemenu__item-link" data-sek="B">Видобуток мінеральної сировини для хімічної промисловості та добрив</a></li><li class="sidemenu__item">
+                <a href="/kved/08.92" class="sidemenu__item-link" data-sek="B">Видобуток торфу</a></li><li class="sidemenu__item">
+                <a href="/kved/08.93" class="sidemenu__item-link" data-sek="B">Видобуток солі</a></li><li class="sidemenu__item">
+                <a href="/kved/08.99" class="sidemenu__item-link" data-sek="B">Видобуток інших корисних копалин і розробки кар’єрів</a></li></ul></li><li class="sidemenu__item"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="09">Надання допоміжних послуг у сфері добувної промисловості та розроблення кар’єрів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/09.10" class="sidemenu__item-link" data-sek="B">Надання послуг в сфері видобутку нафти і природного газу</a></li><li class="sidemenu__item">
+                <a href="/kved/09.90" class="sidemenu__item-link" data-sek="B">Надання послуг в сфері видобутку інших корисних копалин</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="C"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_pererobn-prom"></use></svg>Переробна промисловість </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="10">Виробництво харчових продуктів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/10.11" class="sidemenu__item-link" data-sek="C">Виробництво м’яса</a></li><li class="sidemenu__item">
+                <a href="/kved/10.12" class="sidemenu__item-link" data-sek="C">Виробництво м’яса свійської птиці</a></li><li class="sidemenu__item">
+                <a href="/kved/10.13" class="sidemenu__item-link" data-sek="C">Виробництво м’ясних продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.20" class="sidemenu__item-link" data-sek="C">Переробка та консервування риби, ракоподібних та молюсків</a></li><li class="sidemenu__item">
+                <a href="/kved/10.31" class="sidemenu__item-link" data-sek="C">Переробка та консервування картоплі</a></li><li class="sidemenu__item">
+                <a href="/kved/10.32" class="sidemenu__item-link" data-sek="C">Виробництво фруктових та овочевих соків</a></li><li class="sidemenu__item">
+                <a href="/kved/10.39" class="sidemenu__item-link" data-sek="C">Інші види переробки і консервування фруктів і овочів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.41" class="sidemenu__item-link" data-sek="C">Виробництво олії та тваринних жирів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.42" class="sidemenu__item-link" data-sek="C">Виробництво маргарину та подібних харчових жирів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.51" class="sidemenu__item-link" data-sek="C">Переробка молока, виробництво масла та сиру</a></li><li class="sidemenu__item">
+                <a href="/kved/10.52" class="sidemenu__item-link" data-sek="C">Виробництво морозива</a></li><li class="sidemenu__item">
+                <a href="/kved/10.61" class="sidemenu__item-link" data-sek="C">Виробництво продуктів борошномельно-круп’яної промисловості</a></li><li class="sidemenu__item">
+                <a href="/kved/10.62" class="sidemenu__item-link" data-sek="C">Виробництво крохмалю та крохмальних продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.71" class="sidemenu__item-link" data-sek="C">Виробництво хліба та хлібобулочних виробів нетривалого зберігання</a></li><li class="sidemenu__item">
+                <a href="/kved/10.72" class="sidemenu__item-link" data-sek="C">Виробництво сухарів і сухого печива тривалого зберігання</a></li><li class="sidemenu__item">
+                <a href="/kved/10.73" class="sidemenu__item-link" data-sek="C">Виробництво макаронних виробів і подібних борошняних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.81" class="sidemenu__item-link" data-sek="C">Виробництво цукру</a></li><li class="sidemenu__item">
+                <a href="/kved/10.82" class="sidemenu__item-link" data-sek="C">Виробництво какао, шоколаду та цукрових кондитерських виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.83" class="sidemenu__item-link" data-sek="C">Виробництво чаю та кави</a></li><li class="sidemenu__item">
+                <a href="/kved/10.84" class="sidemenu__item-link" data-sek="C">Виробництво прянощів та приправ</a></li><li class="sidemenu__item">
+                <a href="/kved/10.85" class="sidemenu__item-link" data-sek="C">Виробництво готової їжі та страв</a></li><li class="sidemenu__item">
+                <a href="/kved/10.86" class="sidemenu__item-link" data-sek="C">Виробництво дитячого харчування та дієтичних харчових продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.89" class="sidemenu__item-link" data-sek="C">Виробництво харчових продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/10.91" class="sidemenu__item-link" data-sek="C">Виробництво готових кормів для тварин, що утримуються на фермах</a></li><li class="sidemenu__item">
+                <a href="/kved/10.92" class="sidemenu__item-link" data-sek="C">Виробництво готових кормів для домашніх тварин</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="11">Виробництво напоїв</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/11.01" class="sidemenu__item-link" data-sek="C">Дистиляція, ректифікація та змішування алкогольних напоїв</a></li><li class="sidemenu__item">
+                <a href="/kved/11.02" class="sidemenu__item-link" data-sek="C">Виробництво вин</a></li><li class="sidemenu__item">
+                <a href="/kved/11.03" class="sidemenu__item-link" data-sek="C">Виробництво сидру та інших плодово-ягідних вин</a></li><li class="sidemenu__item">
+                <a href="/kved/11.04" class="sidemenu__item-link" data-sek="C">Виробництво недистильованих напоїв із зброджуваних продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/11.05" class="sidemenu__item-link" data-sek="C">Виробництво пива</a></li><li class="sidemenu__item">
+                <a href="/kved/11.06" class="sidemenu__item-link" data-sek="C">Виробництво солоду</a></li><li class="sidemenu__item">
+                <a href="/kved/11.07" class="sidemenu__item-link" data-sek="C">Виробництво безалкогольних напоїв, мінеральних вод розлитих в пляшки</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="12">Виробництво тютюнових виробів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/12.00" class="sidemenu__item-link" data-sek="C">Виробництво тютюнових виробів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="13">Текстильне виробництво</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/13.10" class="sidemenu__item-link" data-sek="C">Підготовка та прядіння текстильних волокон</a></li><li class="sidemenu__item">
+                <a href="/kved/13.20" class="sidemenu__item-link" data-sek="C">Ткацьке виробництво</a></li><li class="sidemenu__item">
+                <a href="/kved/13.30" class="sidemenu__item-link" data-sek="C">Оздоблення текстильних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/13.91" class="sidemenu__item-link" data-sek="C">Виробництво трикотажного полотна</a></li><li class="sidemenu__item">
+                <a href="/kved/13.92" class="sidemenu__item-link" data-sek="C">Виробництво готових текстильних виробів, крім одягу</a></li><li class="sidemenu__item">
+                <a href="/kved/13.93" class="sidemenu__item-link" data-sek="C">Виробництво килимів та килимових виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/13.94" class="sidemenu__item-link" data-sek="C">Виробництво канатів, мотузок, шпагату та сіток</a></li><li class="sidemenu__item">
+                <a href="/kved/13.95" class="sidemenu__item-link" data-sek="C">Виробництво нетканих текстильних матеріалів та виробів з них</a></li><li class="sidemenu__item">
+                <a href="/kved/13.96" class="sidemenu__item-link" data-sek="C">Виробництво текстильних виробів технічного та промислового призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/13.99" class="sidemenu__item-link" data-sek="C">Виробництво текстильних виробів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="14">Виробництво одягу</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/14.11" class="sidemenu__item-link" data-sek="C">Виробництво одягу зі шкіри</a></li><li class="sidemenu__item">
+                <a href="/kved/14.12" class="sidemenu__item-link" data-sek="C">Виробництво робочого одягу</a></li><li class="sidemenu__item">
+                <a href="/kved/14.13" class="sidemenu__item-link" data-sek="C">Виробництво іншого верхнього одягу</a></li><li class="sidemenu__item">
+                <a href="/kved/14.14" class="sidemenu__item-link" data-sek="C">Виробництво спіднього одягу</a></li><li class="sidemenu__item">
+                <a href="/kved/14.19" class="sidemenu__item-link" data-sek="C">Виробництво інших видів одягу та аксесуарів</a></li><li class="sidemenu__item">
+                <a href="/kved/14.20" class="sidemenu__item-link" data-sek="C">Виробництво виробів з хутра</a></li><li class="sidemenu__item">
+                <a href="/kved/14.31" class="sidemenu__item-link" data-sek="C">Виробництво панчішно-шкарпеткових виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/14.39" class="sidemenu__item-link" data-sek="C">Виробництво іншого трикотажного та в’язаного одягу</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="15">Виробництво шкіри, виробів зі шкіри та інших матеріалів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/15.11" class="sidemenu__item-link" data-sek="C">Дублення шкір і оздоблення шкіри; вичинка та фарбування хутра</a></li><li class="sidemenu__item">
+                <a href="/kved/15.12" class="sidemenu__item-link" data-sek="C">Виробництво дорожніх виробів, сумок, зі шкіри та інших матеріалів</a></li><li class="sidemenu__item">
+                <a href="/kved/15.20" class="sidemenu__item-link" data-sek="C">Виробництво взуття</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="16">Оброблення деревини та виготовлення виробів з деревини та корка, крім меблів; виготовлення виробів із соломки та рослинних матеріалів для плетіння</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/16.10" class="sidemenu__item-link" data-sek="C">Лісопильне та стругальне виробництво</a></li><li class="sidemenu__item">
+                <a href="/kved/16.21" class="sidemenu__item-link" data-sek="C">Виробництво фанери, деревних плит і панелей</a></li><li class="sidemenu__item">
+                <a href="/kved/16.22" class="sidemenu__item-link" data-sek="C">Виробництво щитового паркету</a></li><li class="sidemenu__item">
+                <a href="/kved/16.23" class="sidemenu__item-link" data-sek="C">Виробництво дерев’яних будівельних конструкцій та столярних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/16.24" class="sidemenu__item-link" data-sek="C">Виробництво дерев’яної тари</a></li><li class="sidemenu__item">
+                <a href="/kved/16.29" class="sidemenu__item-link" data-sek="C">Виробництво виробів з деревини</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="17">Виробництво паперу та паперових виробів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/17.11" class="sidemenu__item-link" data-sek="C">Виробництво паперової маси</a></li><li class="sidemenu__item">
+                <a href="/kved/17.12" class="sidemenu__item-link" data-sek="C">Виробництво паперу та картону</a></li><li class="sidemenu__item">
+                <a href="/kved/17.21" class="sidemenu__item-link" data-sek="C">Виробництво гофрованого паперу та картону, паперової та картонної тари</a></li><li class="sidemenu__item">
+                <a href="/kved/17.22" class="sidemenu__item-link" data-sek="C">Виробництво паперових виробів господарсько-побутового та санітарно-гігієнічного призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/17.23" class="sidemenu__item-link" data-sek="C">Виробництво паперових канцелярських виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/17.24" class="sidemenu__item-link" data-sek="C">Виробництво шпалер</a></li><li class="sidemenu__item">
+                <a href="/kved/17.29" class="sidemenu__item-link" data-sek="C">Виробництво виробів з паперу та картону</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="18">Поліграфічна діяльність, тиражування записаної інформації</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/18.11" class="sidemenu__item-link" data-sek="C">Друкування газет</a></li><li class="sidemenu__item">
+                <a href="/kved/18.12" class="sidemenu__item-link" data-sek="C">Друкування іншої продукції</a></li><li class="sidemenu__item">
+                <a href="/kved/18.13" class="sidemenu__item-link" data-sek="C">Виготовлення друкованих форм і надання інших поліграфічних послуг</a></li><li class="sidemenu__item">
+                <a href="/kved/18.14" class="sidemenu__item-link" data-sek="C">Палітурна діяльність і надання пов’язаних з нею послуг</a></li><li class="sidemenu__item">
+                <a href="/kved/18.20" class="sidemenu__item-link" data-sek="C">Виробництво звуко-, відео та програмного забезпечення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="19">Виробництво коксу та продуктів нафтоперероблення</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/19.10" class="sidemenu__item-link" data-sek="C">Виробництво коксу і коксопродуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/19.20" class="sidemenu__item-link" data-sek="C">Виробництво продуктів нафтопереробки</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="20">Виробництво хімічних речовин і хімічної продукції</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/20.11" class="sidemenu__item-link" data-sek="C">Виробництво промислових газів</a></li><li class="sidemenu__item">
+                <a href="/kved/20.12" class="sidemenu__item-link" data-sek="C">Виробництво барвників та пігментів</a></li><li class="sidemenu__item">
+                <a href="/kved/20.13" class="sidemenu__item-link" data-sek="C">Виробництво інших основних неорганічних хімічних речовин</a></li><li class="sidemenu__item">
+                <a href="/kved/20.14" class="sidemenu__item-link" data-sek="C">Виробництво інших основних органічних хімічних речовин</a></li><li class="sidemenu__item">
+                <a href="/kved/20.15" class="sidemenu__item-link" data-sek="C">Виробництво добрив та азотних сполук</a></li><li class="sidemenu__item">
+                <a href="/kved/20.16" class="sidemenu__item-link" data-sek="C">Виробництво пластмас у первинних формах</a></li><li class="sidemenu__item">
+                <a href="/kved/20.17" class="sidemenu__item-link" data-sek="C">Виробництво синтетичного каучуку в первинних формах</a></li><li class="sidemenu__item">
+                <a href="/kved/20.20" class="sidemenu__item-link" data-sek="C">Виробництво пестицидів та іншої агрохімічної продукції</a></li><li class="sidemenu__item">
+                <a href="/kved/20.30" class="sidemenu__item-link" data-sek="C">Виробництво фарб, лаків і подібної продукції, друкарської фарби та мастик</a></li><li class="sidemenu__item">
+                <a href="/kved/20.41" class="sidemenu__item-link" data-sek="C">Виробництво мила та миючих засобів, засобів для чищення та полірування</a></li><li class="sidemenu__item">
+                <a href="/kved/20.42" class="sidemenu__item-link" data-sek="C">Виробництво парфумерних та косметичних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/20.51" class="sidemenu__item-link" data-sek="C">Виробництво вибухових речовин</a></li><li class="sidemenu__item">
+                <a href="/kved/20.52" class="sidemenu__item-link" data-sek="C">Виробництво клеїв</a></li><li class="sidemenu__item">
+                <a href="/kved/20.53" class="sidemenu__item-link" data-sek="C">Виробництво ефірних олій</a></li><li class="sidemenu__item">
+                <a href="/kved/20.59" class="sidemenu__item-link" data-sek="C">Виробництво хімічної продукції</a></li><li class="sidemenu__item">
+                <a href="/kved/20.60" class="sidemenu__item-link" data-sek="C">Виробництво штучних та синтетичних волокон</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="21">Виробництво основних фармацевтичних продуктів і фармацевтичних препаратів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/21.10" class="sidemenu__item-link" data-sek="C">Виробництво основних фармацевтичних продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/21.20" class="sidemenu__item-link" data-sek="C">Виробництво фармацевтичних препаратів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="22">Виробництво гумових і пластмасових виробів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/22.11" class="sidemenu__item-link" data-sek="C">Виробництво гумових шин, покришок та камер</a></li><li class="sidemenu__item">
+                <a href="/kved/22.19" class="sidemenu__item-link" data-sek="C">Виробництво гумових виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/22.21" class="sidemenu__item-link" data-sek="C">Виробництво плит, листів, труб і профілів з пластмаси</a></li><li class="sidemenu__item">
+                <a href="/kved/22.22" class="sidemenu__item-link" data-sek="C">Виробництво тари з пластмас</a></li><li class="sidemenu__item">
+                <a href="/kved/22.23" class="sidemenu__item-link" data-sek="C">Виробництво будівельних виробів з пластмас</a></li><li class="sidemenu__item">
+                <a href="/kved/22.29" class="sidemenu__item-link" data-sek="C">Виробництво інших виробів з пластмас</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="23">Виробництво іншої неметалевої мінеральної продукції</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/23.11" class="sidemenu__item-link" data-sek="C">Виробництво листового скла</a></li><li class="sidemenu__item">
+                <a href="/kved/23.12" class="sidemenu__item-link" data-sek="C">Формування та оброблення листового скла</a></li><li class="sidemenu__item">
+                <a href="/kved/23.13" class="sidemenu__item-link" data-sek="C">Виробництво полого скла</a></li><li class="sidemenu__item">
+                <a href="/kved/23.14" class="sidemenu__item-link" data-sek="C">Виробництво скловолокна</a></li><li class="sidemenu__item">
+                <a href="/kved/23.19" class="sidemenu__item-link" data-sek="C">Виробництво та оброблення інших скляних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.20" class="sidemenu__item-link" data-sek="C">Виробництво вогнетривких виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.31" class="sidemenu__item-link" data-sek="C">Виробництво керамічних плиток та плит</a></li><li class="sidemenu__item">
+                <a href="/kved/23.32" class="sidemenu__item-link" data-sek="C">Виробництво цегли, черепиці та інших будівельних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.41" class="sidemenu__item-link" data-sek="C">Виробництво господарських та декоративних керамічних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.42" class="sidemenu__item-link" data-sek="C">Виробництво керамічних санітарно-технічних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.43" class="sidemenu__item-link" data-sek="C">Виробництво керамічних ізоляторів та ізоляційної арматури</a></li><li class="sidemenu__item">
+                <a href="/kved/23.44" class="sidemenu__item-link" data-sek="C">Виробництво керамічних виробів технічного призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/23.49" class="sidemenu__item-link" data-sek="C">Виробництво керамічних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.51" class="sidemenu__item-link" data-sek="C">Виробництво цементу</a></li><li class="sidemenu__item">
+                <a href="/kved/23.52" class="sidemenu__item-link" data-sek="C">Виробництво вапна та гіпсових сумішей</a></li><li class="sidemenu__item">
+                <a href="/kved/23.61" class="sidemenu__item-link" data-sek="C">Виробництво виробів з бетону для будівництва</a></li><li class="sidemenu__item">
+                <a href="/kved/23.62" class="sidemenu__item-link" data-sek="C">Виробництво виробів з гіпсу для будівництва</a></li><li class="sidemenu__item">
+                <a href="/kved/23.63" class="sidemenu__item-link" data-sek="C">Виробництво бетонних розчинів, готових для використання</a></li><li class="sidemenu__item">
+                <a href="/kved/23.64" class="sidemenu__item-link" data-sek="C">Виробництво сухих будівельних сумішей</a></li><li class="sidemenu__item">
+                <a href="/kved/23.65" class="sidemenu__item-link" data-sek="C">Виробництво виробів з волокнистого цементу</a></li><li class="sidemenu__item">
+                <a href="/kved/23.69" class="sidemenu__item-link" data-sek="C">Виробництво виробів з бетону, гіпсу та цементу</a></li><li class="sidemenu__item">
+                <a href="/kved/23.70" class="sidemenu__item-link" data-sek="C">Різка, обробка та оздоблення декоративного та будівельного каменю</a></li><li class="sidemenu__item">
+                <a href="/kved/23.91" class="sidemenu__item-link" data-sek="C">Виробництво абразивних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/23.99" class="sidemenu__item-link" data-sek="C">Виробництво різних неметалевих мінеральних виробів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="24">Металургійне виробництво</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/24.10" class="sidemenu__item-link" data-sek="C">Виробництво чавуну, сталі та феросплавів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.20" class="sidemenu__item-link" data-sek="C">Виробництво труб, порожнистих профілів і фітингів зі сталі</a></li><li class="sidemenu__item">
+                <a href="/kved/24.31" class="sidemenu__item-link" data-sek="C">Холодне волочіння прутків і профілів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.32" class="sidemenu__item-link" data-sek="C">Холодний прокат вузької смуги</a></li><li class="sidemenu__item">
+                <a href="/kved/24.33" class="sidemenu__item-link" data-sek="C">Холодне штампування та гнуття</a></li><li class="sidemenu__item">
+                <a href="/kved/24.34" class="sidemenu__item-link" data-sek="C">Холодне волочіння дроту</a></li><li class="sidemenu__item">
+                <a href="/kved/24.41" class="sidemenu__item-link" data-sek="C">Виробництво дорогоцінних металів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.42" class="sidemenu__item-link" data-sek="C">Виробництво алюмінію</a></li><li class="sidemenu__item">
+                <a href="/kved/24.43" class="sidemenu__item-link" data-sek="C">Виробництво свинцю, цинку та олова</a></li><li class="sidemenu__item">
+                <a href="/kved/24.44" class="sidemenu__item-link" data-sek="C">Виробництво міді</a></li><li class="sidemenu__item">
+                <a href="/kved/24.45" class="sidemenu__item-link" data-sek="C">Виробництво інших кольорових металів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.46" class="sidemenu__item-link" data-sek="C">Виробництво ядерних матеріалів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.51" class="sidemenu__item-link" data-sek="C">Лиття чавуну</a></li><li class="sidemenu__item">
+                <a href="/kved/24.52" class="sidemenu__item-link" data-sek="C">Послуги лиття сталі</a></li><li class="sidemenu__item">
+                <a href="/kved/24.53" class="sidemenu__item-link" data-sek="C">Лиття легких кольорових металів</a></li><li class="sidemenu__item">
+                <a href="/kved/24.54" class="sidemenu__item-link" data-sek="C">Лиття інших кольорових металів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="25">Виробництво готових металевих виробів, крім машин і устатковання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/25.11" class="sidemenu__item-link" data-sek="C">Виробництво будівельних металевих конструкцій</a></li><li class="sidemenu__item">
+                <a href="/kved/25.12" class="sidemenu__item-link" data-sek="C">Виробництво металевих дверей і вікон</a></li><li class="sidemenu__item">
+                <a href="/kved/25.21" class="sidemenu__item-link" data-sek="C">Виробництво радіаторів та котлів центрального опалення</a></li><li class="sidemenu__item">
+                <a href="/kved/25.29" class="sidemenu__item-link" data-sek="C">Виробництво інших металевих баків, резервуарів та контейнерів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.30" class="sidemenu__item-link" data-sek="C">Виробництво парових котлів, крім котлів центрального опалення</a></li><li class="sidemenu__item">
+                <a href="/kved/25.40" class="sidemenu__item-link" data-sek="C">Виробництво зброї та боєприпасів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.50" class="sidemenu__item-link" data-sek="C">Кування, штампування, карбування; порошкова металургія</a></li><li class="sidemenu__item">
+                <a href="/kved/25.61" class="sidemenu__item-link" data-sek="C">Обробка металів та нанесення покриттів на метали</a></li><li class="sidemenu__item">
+                <a href="/kved/25.62" class="sidemenu__item-link" data-sek="C">Механічна обробка металевих виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.71" class="sidemenu__item-link" data-sek="C">Виробництво столових приборів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.72" class="sidemenu__item-link" data-sek="C">Виробництво замків і дверних петель</a></li><li class="sidemenu__item">
+                <a href="/kved/25.73" class="sidemenu__item-link" data-sek="C">Виробництво інструментів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.91" class="sidemenu__item-link" data-sek="C">Виробництво сталевих бочок і подібних контейнерів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.92" class="sidemenu__item-link" data-sek="C">Виробництво легких металевих упаковок</a></li><li class="sidemenu__item">
+                <a href="/kved/25.93" class="sidemenu__item-link" data-sek="C">Виробництво виробів з дроту, ланцюгів і пружин</a></li><li class="sidemenu__item">
+                <a href="/kved/25.94" class="sidemenu__item-link" data-sek="C">Виробництво кріпильних і гвинтонарізних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/25.99" class="sidemenu__item-link" data-sek="C">Виробництво готових металевих виробів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="26">Виробництво комп’ютерів, електронної та оптичної продукції</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/26.11" class="sidemenu__item-link" data-sek="C">Виробництво електронних компонентів</a></li><li class="sidemenu__item">
+                <a href="/kved/26.12" class="sidemenu__item-link" data-sek="C">Виробництво змонтованих друкованих плат</a></li><li class="sidemenu__item">
+                <a href="/kved/26.20" class="sidemenu__item-link" data-sek="C">Виробництво комп’ютерів і периферійного обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/26.30" class="sidemenu__item-link" data-sek="C">Виробництво обладнання зв’язку</a></li><li class="sidemenu__item">
+                <a href="/kved/26.40" class="sidemenu__item-link" data-sek="C">Виробництво електронної апаратури побутового призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/26.51" class="sidemenu__item-link" data-sek="C">Виробництво інструментів і обладнання для вимірювання</a></li><li class="sidemenu__item">
+                <a href="/kved/26.52" class="sidemenu__item-link" data-sek="C">Виробництво годинників</a></li><li class="sidemenu__item">
+                <a href="/kved/26.60" class="sidemenu__item-link" data-sek="C">Виробництво радіологічного, електромедичного і електротерапевтичного обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/26.70" class="sidemenu__item-link" data-sek="C">Виробництво оптичних приладів та фотографічного устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/26.80" class="sidemenu__item-link" data-sek="C">Виробництво магнітних і оптичних носіїв даних</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="27">Виробництво електричного устатковання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/27.11" class="sidemenu__item-link" data-sek="C">Виробництво електродвигунів, генераторів і трансформаторів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.12" class="sidemenu__item-link" data-sek="C">Виробництво електророзподільної та контрольної апаратури</a></li><li class="sidemenu__item">
+                <a href="/kved/27.20" class="sidemenu__item-link" data-sek="C">Виробництво батарей і акумуляторів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.31" class="sidemenu__item-link" data-sek="C">Виробництво волоконно-оптичних кабелів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.32" class="sidemenu__item-link" data-sek="C">Виробництво інших видів електронних і електричних проводів і кабелів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.33" class="sidemenu__item-link" data-sek="C">Виробництво електромонтажних пристроїв</a></li><li class="sidemenu__item">
+                <a href="/kved/27.40" class="sidemenu__item-link" data-sek="C">Виробництво електричного освітлювального обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/27.51" class="sidemenu__item-link" data-sek="C">Виробництво електричних побутових приладів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.52" class="sidemenu__item-link" data-sek="C">Виробництво неелектричних побутових приладів</a></li><li class="sidemenu__item">
+                <a href="/kved/27.90" class="sidemenu__item-link" data-sek="C">Виробництво іншого електрообладнання</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="28">Виробництво машин і устатковання, н.в.і.у.</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/28.11" class="sidemenu__item-link" data-sek="C">Виробництво двигунів і турбін, автотранспортних і мотоциклетних двигунів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.12" class="sidemenu__item-link" data-sek="C">Виробництво гідравлічного та пневматичного обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/28.13" class="sidemenu__item-link" data-sek="C">Виробництво насосів і компресорів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.14" class="sidemenu__item-link" data-sek="C">Виробництво кранів і клапанів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.15" class="sidemenu__item-link" data-sek="C">Виробництво зубчастих передач, елементів механічних передач та приводів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.21" class="sidemenu__item-link" data-sek="C">Виробництво печей та пічних пальників</a></li><li class="sidemenu__item">
+                <a href="/kved/28.22" class="sidemenu__item-link" data-sek="C">Виробництво підіймального та вантажно-розвантажувального обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/28.23" class="sidemenu__item-link" data-sek="C">Виробництво офісних машин і устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/28.24" class="sidemenu__item-link" data-sek="C">Виробництво ручних електромеханічних і пневматичних інструментів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.25" class="sidemenu__item-link" data-sek="C">Виробництво промислового холодильного та вентиляційного устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/28.29" class="sidemenu__item-link" data-sek="C">Виробництво машин та устатковання загального призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/28.30" class="sidemenu__item-link" data-sek="C">Виробництво машин та устатковання для сільського та лісового господарства</a></li><li class="sidemenu__item">
+                <a href="/kved/28.41" class="sidemenu__item-link" data-sek="C">Виробництво металообробних машин</a></li><li class="sidemenu__item">
+                <a href="/kved/28.49" class="sidemenu__item-link" data-sek="C">Виробництво верстатів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.91" class="sidemenu__item-link" data-sek="C">Виробництво машин та устаткування для металургії</a></li><li class="sidemenu__item">
+                <a href="/kved/28.92" class="sidemenu__item-link" data-sek="C">Виробництво машин та устаткування для добувної промисловості та будівництва</a></li><li class="sidemenu__item">
+                <a href="/kved/28.93" class="sidemenu__item-link" data-sek="C">Виробництво машин та устатковання для виготовлення харчових продуктів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.94" class="sidemenu__item-link" data-sek="C">Виробництво машин та устатковання для виготовлення текстильних і шкіряних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/28.95" class="sidemenu__item-link" data-sek="C">Виробництво машин та устаткування для виготовлення паперу та картону</a></li><li class="sidemenu__item">
+                <a href="/kved/28.96" class="sidemenu__item-link" data-sek="C">Виробництво машин та устаткування для виготовлення пластмас і гуми</a></li><li class="sidemenu__item">
+                <a href="/kved/28.99" class="sidemenu__item-link" data-sek="C">Виробництво машин та устаткування спеціального призначення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="29">Виробництво автотранспортних засобів, причепів і напівпричепів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/29.10" class="sidemenu__item-link" data-sek="C">Виробництво автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/29.20" class="sidemenu__item-link" data-sek="C">Виробництво кузовів для автотранспортних засобів, причепів і напівпричепів</a></li><li class="sidemenu__item">
+                <a href="/kved/29.31" class="sidemenu__item-link" data-sek="C">Виробництво електричного та електронного устаткування для автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/29.32" class="sidemenu__item-link" data-sek="C">Виробництво вузлів, деталей та приладдя для автотранспортних засобів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="30">Виробництво інших транспортних засобів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/30.11" class="sidemenu__item-link" data-sek="C">Будівництво суден і плавучих конструкцій</a></li><li class="sidemenu__item">
+                <a href="/kved/30.12" class="sidemenu__item-link" data-sek="C">Будування прогулянкових та спортивних човнів</a></li><li class="sidemenu__item">
+                <a href="/kved/30.20" class="sidemenu__item-link" data-sek="C">Виробництво залізничних локомотивів і рухомого складу</a></li><li class="sidemenu__item">
+                <a href="/kved/30.30" class="sidemenu__item-link" data-sek="C">Виробництво повітряних і космічних літальних апаратів</a></li><li class="sidemenu__item">
+                <a href="/kved/30.40" class="sidemenu__item-link" data-sek="C">Виробництво військових транспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/30.91" class="sidemenu__item-link" data-sek="C">Виробництво мотоциклів</a></li><li class="sidemenu__item">
+                <a href="/kved/30.92" class="sidemenu__item-link" data-sek="C">Виробництво велосипедів, дитячих та інвалідних колясок</a></li><li class="sidemenu__item">
+                <a href="/kved/30.99" class="sidemenu__item-link" data-sek="C">Виробництво транспортних засобів та устаткування</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="31">Виробництво меблів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/31.01" class="sidemenu__item-link" data-sek="C">Виробництво меблів для офісів та підприємств торгівлі</a></li><li class="sidemenu__item">
+                <a href="/kved/31.02" class="sidemenu__item-link" data-sek="C">Виробництво кухонних меблів</a></li><li class="sidemenu__item">
+                <a href="/kved/31.03" class="sidemenu__item-link" data-sek="C">Виробництво матраців</a></li><li class="sidemenu__item">
+                <a href="/kved/31.09" class="sidemenu__item-link" data-sek="C">Виробництво інших меблів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="32">Виробництво іншої продукції</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/32.11" class="sidemenu__item-link" data-sek="C">Карбування монет</a></li><li class="sidemenu__item">
+                <a href="/kved/32.12" class="sidemenu__item-link" data-sek="C">Виробництво ювелірних та аналогічних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/32.13" class="sidemenu__item-link" data-sek="C">Виробництво біжутерії та подібних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/32.20" class="sidemenu__item-link" data-sek="C">Виробництво музичних інструментів</a></li><li class="sidemenu__item">
+                <a href="/kved/32.30" class="sidemenu__item-link" data-sek="C">Виробництво спортивних товарів</a></li><li class="sidemenu__item">
+                <a href="/kved/32.40" class="sidemenu__item-link" data-sek="C">Виробництво ігор та іграшок</a></li><li class="sidemenu__item">
+                <a href="/kved/32.50" class="sidemenu__item-link" data-sek="C">Виробництво медичних і стоматологічних інструментів і матеріалів</a></li><li class="sidemenu__item">
+                <a href="/kved/32.91" class="sidemenu__item-link" data-sek="C">Виробництво мітел та щіток</a></li><li class="sidemenu__item">
+                <a href="/kved/32.99" class="sidemenu__item-link" data-sek="C">Виробництво іншої продукції</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="33">Ремонт і монтаж машин і устатковання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/33.11" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування металевих виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/33.12" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування машин та устаткування промислового призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/33.13" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування електронного й оптичного устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/33.14" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування електроустаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/33.15" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування суден і човнів</a></li><li class="sidemenu__item">
+                <a href="/kved/33.16" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування повітряних і космічних літальних апаратів</a></li><li class="sidemenu__item">
+                <a href="/kved/33.17" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування інших транспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/33.19" class="sidemenu__item-link" data-sek="C">Ремонт і технічне обслуговування інших машин та устатковання</a></li><li class="sidemenu__item">
+                <a href="/kved/33.20" class="sidemenu__item-link" data-sek="C">Установка і монтаж машин і устаткування</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="D"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_elektro"></use></svg>Постачання електроенергії </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="35">Постачання електроенергії, газу, пари та кондиційованого повітря</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/35.11" class="sidemenu__item-link" data-sek="D">Виробництво електроенергії</a></li><li class="sidemenu__item">
+                <a href="/kved/35.12" class="sidemenu__item-link" data-sek="D">Передача електроенергії</a></li><li class="sidemenu__item">
+                <a href="/kved/35.13" class="sidemenu__item-link" data-sek="D">Розподіл електроенергії</a></li><li class="sidemenu__item">
+                <a href="/kved/35.14" class="sidemenu__item-link" data-sek="D">Торгівля електроенергією</a></li><li class="sidemenu__item">
+                <a href="/kved/35.21" class="sidemenu__item-link" data-sek="D">Виробництво газу</a></li><li class="sidemenu__item">
+                <a href="/kved/35.22" class="sidemenu__item-link" data-sek="D">Розподілення газоподібного палива через місцеві трубопроводи</a></li><li class="sidemenu__item">
+                <a href="/kved/35.23" class="sidemenu__item-link" data-sek="D">Торгівля газом через місцеві трубопроводи</a></li><li class="sidemenu__item">
+                <a href="/kved/35.30" class="sidemenu__item-link" data-sek="D">Виробництво, гарячої води і кондиційоване повітря</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="E"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_vodopostach"></use></svg>Водопостачання, каналізація </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="36">Забір, очищення та постачання води</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/36.00" class="sidemenu__item-link" data-sek="E">Забір, очищення та постачання води</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="37">Каналізація, відведення й очищення стічних вод</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/37.00" class="sidemenu__item-link" data-sek="E">Каналізація, відведення й очищення стічних вод</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="38">Збирання, оброблення й видалення відходів; відновлення матеріалів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/38.11" class="sidemenu__item-link" data-sek="E">Збір безпечних відходів</a></li><li class="sidemenu__item">
+                <a href="/kved/38.12" class="sidemenu__item-link" data-sek="E">Збір небезпечних відходів</a></li><li class="sidemenu__item">
+                <a href="/kved/38.21" class="sidemenu__item-link" data-sek="E">Переробка та вилучення безпечних відходів</a></li><li class="sidemenu__item">
+                <a href="/kved/38.22" class="sidemenu__item-link" data-sek="E">Переробка та вилучення небезпечних відходів</a></li><li class="sidemenu__item">
+                <a href="/kved/38.31" class="sidemenu__item-link" data-sek="E">Демонтаж (розбирання) машин і обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/38.32" class="sidemenu__item-link" data-sek="E">Відновлення відсортованих відходів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="39">Діяльність щодо поводження з відходами</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/39.00" class="sidemenu__item-link" data-sek="E">Діяльність щодо поводження з відходами</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="F"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_budivnyctvo"></use></svg>Будівництво </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="41">Будівництво будівель</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/41.10" class="sidemenu__item-link" data-sek="F">Організація будівництва будівель</a></li><li class="sidemenu__item">
+                <a href="/kved/41.20" class="sidemenu__item-link" data-sek="F">Будівництво житлових і нежитлових будівель</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="42">Будівництво споруд</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/42.11" class="sidemenu__item-link" data-sek="F">Будівництво доріг і автострад</a></li><li class="sidemenu__item">
+                <a href="/kved/42.12" class="sidemenu__item-link" data-sek="F">Будівництво залізниць і метрополітену</a></li><li class="sidemenu__item">
+                <a href="/kved/42.13" class="sidemenu__item-link" data-sek="F">Будівництво мостів і тунелів</a></li><li class="sidemenu__item">
+                <a href="/kved/42.21" class="sidemenu__item-link" data-sek="F">Будівництво трубопроводів</a></li><li class="sidemenu__item">
+                <a href="/kved/42.22" class="sidemenu__item-link" data-sek="F">Будівництво споруд електропостачання та телекомунікацій</a></li><li class="sidemenu__item">
+                <a href="/kved/42.91" class="sidemenu__item-link" data-sek="F">Будівництво водних споруд</a></li><li class="sidemenu__item">
+                <a href="/kved/42.99" class="sidemenu__item-link" data-sek="F">Будівництво інших споруд</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="43">Спеціалізовані будівельні роботи</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/43.11" class="sidemenu__item-link" data-sek="F">Знесення</a></li><li class="sidemenu__item">
+                <a href="/kved/43.12" class="sidemenu__item-link" data-sek="F">Підготовчі роботи на будівельному майданчику</a></li><li class="sidemenu__item">
+                <a href="/kved/43.13" class="sidemenu__item-link" data-sek="F">Розвідувальне буріння</a></li><li class="sidemenu__item">
+                <a href="/kved/43.21" class="sidemenu__item-link" data-sek="F">Електромонтажні роботи</a></li><li class="sidemenu__item">
+                <a href="/kved/43.22" class="sidemenu__item-link" data-sek="F">Монтаж водопровідних мереж, систем опалення та кондиціонування</a></li><li class="sidemenu__item">
+                <a href="/kved/43.29" class="sidemenu__item-link" data-sek="F">Інші будівельно-монтажні роботи</a></li><li class="sidemenu__item">
+                <a href="/kved/43.31" class="sidemenu__item-link" data-sek="F">Штукатурні роботи</a></li><li class="sidemenu__item">
+                <a href="/kved/43.32" class="sidemenu__item-link" data-sek="F">Установка столярних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/43.33" class="sidemenu__item-link" data-sek="F">Покриття підлоги та облицювання стін</a></li><li class="sidemenu__item">
+                <a href="/kved/43.34" class="sidemenu__item-link" data-sek="F">Малярні роботи та скління</a></li><li class="sidemenu__item">
+                <a href="/kved/43.39" class="sidemenu__item-link" data-sek="F">Інші роботи з завершення будівництва</a></li><li class="sidemenu__item">
+                <a href="/kved/43.91" class="sidemenu__item-link" data-sek="F">Покрівельні роботи</a></li><li class="sidemenu__item">
+                <a href="/kved/43.99" class="sidemenu__item-link" data-sek="F">Інші спеціалізовані будівельні роботи</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="G"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_torgiv"></use></svg>Оптова та роздрібна торгівля </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="45">Оптова та роздрібна торгівля автотранспортними засобами та мотоциклами, їх ремонт</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/45.11" class="sidemenu__item-link" data-sek="G">Торгівля автомобілями та легковими транспортними засобами</a></li><li class="sidemenu__item">
+                <a href="/kved/45.19" class="sidemenu__item-link" data-sek="G">Торгівля іншими автотранспортними засобами</a></li><li class="sidemenu__item">
+                <a href="/kved/45.20" class="sidemenu__item-link" data-sek="G">Технічне обслуговування та ремонт автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/45.31" class="sidemenu__item-link" data-sek="G">Оптова торгівля деталями для автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/45.32" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля деталями для автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/45.40" class="sidemenu__item-link" data-sek="G">Торгівля мотоциклами, деталями і приладдям до них</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="46">Оптова торгівля, крім торгівлі автотранспортними засобами та мотоциклами</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/46.11" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі сільськогосподарською сировиною,</a></li><li class="sidemenu__item">
+                <a href="/kved/46.12" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі паливом, рудами, металами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.13" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі деревиною та будівельними матеріалами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.14" class="sidemenu__item-link" data-sek="G">Посередники в торгівлі машинами, промисловим устаткуванням, кораблями та літаками</a></li><li class="sidemenu__item">
+                <a href="/kved/46.15" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі меблями, господарськими товарами, залізними виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.16" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі текстильними виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.17" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі продуктами харчування</a></li><li class="sidemenu__item">
+                <a href="/kved/46.18" class="sidemenu__item-link" data-sek="G">Діяльність посередників, що спеціалізуються в торгівлі іншими товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.19" class="sidemenu__item-link" data-sek="G">Діяльність посередників у торгівлі товарами широкого асортименту</a></li><li class="sidemenu__item">
+                <a href="/kved/46.21" class="sidemenu__item-link" data-sek="G">Оптова торгівля зерном, тютюном, насінням та кормами для тварин</a></li><li class="sidemenu__item">
+                <a href="/kved/46.22" class="sidemenu__item-link" data-sek="G">Оптова торгівля квітами та іншими рослинами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.23" class="sidemenu__item-link" data-sek="G">Оптова торгівля живими тваринами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.24" class="sidemenu__item-link" data-sek="G">Оптова торгівля шкірсировиною, шкурами і шкірою</a></li><li class="sidemenu__item">
+                <a href="/kved/46.31" class="sidemenu__item-link" data-sek="G">Оптова торгівля фруктами та овочами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.32" class="sidemenu__item-link" data-sek="G">Оптова торгівля м’ясом та м’ясними продуктами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.33" class="sidemenu__item-link" data-sek="G">Оптова торгівля молочними продуктами, яйцями, харчовими маслами та жирами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.34" class="sidemenu__item-link" data-sek="G">Оптова торгівля напоями</a></li><li class="sidemenu__item">
+                <a href="/kved/46.35" class="sidemenu__item-link" data-sek="G">Оптова торгівля тютюновими виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.36" class="sidemenu__item-link" data-sek="G">Оптова торгівля цукром, шоколадом і кондитерськими виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.37" class="sidemenu__item-link" data-sek="G">Оптова торгівля кавою, чаєм, какао та прянощами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.38" class="sidemenu__item-link" data-sek="G">Оптова торгівля продуктами харчування, рибою, ракоподібними і молюсками</a></li><li class="sidemenu__item">
+                <a href="/kved/46.39" class="sidemenu__item-link" data-sek="G">Неспеціалізована оптова торгівля продуктами харчування, напоями та тютюновими виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.41" class="sidemenu__item-link" data-sek="G">Оптова торгівля текстильними товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.42" class="sidemenu__item-link" data-sek="G">Оптова торгівля одягом та взуттям</a></li><li class="sidemenu__item">
+                <a href="/kved/46.43" class="sidemenu__item-link" data-sek="G">Оптова торгівля побутовими електротоварами й апаратурою побутового призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/46.44" class="sidemenu__item-link" data-sek="G">Оптова торгівля фарфором, скляним посудом і господарськими товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.45" class="sidemenu__item-link" data-sek="G">Оптова торгівля парфумерним та косметичними товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.46" class="sidemenu__item-link" data-sek="G">Оптова торгівля фармацевтичними товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.47" class="sidemenu__item-link" data-sek="G">Оптова торгівля меблями, килимами та освітлювальним приладом</a></li><li class="sidemenu__item">
+                <a href="/kved/46.48" class="sidemenu__item-link" data-sek="G">Оптова торгівля годинниками та ювелірними виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.49" class="sidemenu__item-link" data-sek="G">Оптова торгівля товарами господарського призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/46.51" class="sidemenu__item-link" data-sek="G">Оптова торгівля комп’ютерами, периферійним обладнанням і програмним забезпеченням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.52" class="sidemenu__item-link" data-sek="G">Оптова торгівля електронним і телекомунікаційним обладнанням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.61" class="sidemenu__item-link" data-sek="G">Оптова торгівля сільськогосподарськими машинами і устаткуванням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.62" class="sidemenu__item-link" data-sek="G">Оптова торгівля верстатами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.63" class="sidemenu__item-link" data-sek="G">Оптова торгівля машинами та устаткуванням для добувної промисловості</a></li><li class="sidemenu__item">
+                <a href="/kved/46.64" class="sidemenu__item-link" data-sek="G">Оптова торгівля машинами та устаткуванням для текстильного і трикотажного виробництва</a></li><li class="sidemenu__item">
+                <a href="/kved/46.65" class="sidemenu__item-link" data-sek="G">Оптова торгівля офісними меблями</a></li><li class="sidemenu__item">
+                <a href="/kved/46.66" class="sidemenu__item-link" data-sek="G">Оптова торгівля офісними машинами та устаткуванням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.69" class="sidemenu__item-link" data-sek="G">Оптова торгівля машинами та устаткуванням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.71" class="sidemenu__item-link" data-sek="G">Оптова торгівля твердим, рідким, газоподібним паливом</a></li><li class="sidemenu__item">
+                <a href="/kved/46.72" class="sidemenu__item-link" data-sek="G">Оптова торгівля металами та металевими рудами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.73" class="sidemenu__item-link" data-sek="G">Оптова торгівля лісоматеріалами, будівельними матеріалами і обладнанням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.74" class="sidemenu__item-link" data-sek="G">Оптова торгівля залізними виробами, водопровідним та опалювальним устаткуванням</a></li><li class="sidemenu__item">
+                <a href="/kved/46.75" class="sidemenu__item-link" data-sek="G">Оптова торгівля хімічними продуктами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.76" class="sidemenu__item-link" data-sek="G">Оптова торгівля іншими проміжними продуктами</a></li><li class="sidemenu__item">
+                <a href="/kved/46.77" class="sidemenu__item-link" data-sek="G">Оптова торгівля відходами та брухтом</a></li><li class="sidemenu__item">
+                <a href="/kved/46.90" class="sidemenu__item-link" data-sek="G">Неспеціалізована оптова торгівля</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="47">Роздрібна торгівля, крім торгівлі автотранспортними засобами та мотоциклами</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/47.11" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля в неспеціалізованих магазинах продуктами харчування</a></li><li class="sidemenu__item">
+                <a href="/kved/47.19" class="sidemenu__item-link" data-sek="G">Інші види роздрібної торгівлі в неспеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.21" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля фруктами та овочами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.22" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля м’ясом та м’ясними продуктами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.23" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля рибою, ракоподібними і молюсками в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.24" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля хлібобулочними та цукровими кондитерськими виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.25" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля алкогольними та іншими напоями в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.26" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля тютюновими виробами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.29" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля продуктами харчування в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.30" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля пальним</a></li><li class="sidemenu__item">
+                <a href="/kved/47.41" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля комп’ютерами, периферійним обладнанням і програмним забезпеченням</a></li><li class="sidemenu__item">
+                <a href="/kved/47.42" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля телекомунікаційним обладнанням в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.43" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля електронною апаратурою побутового призначення для приймання, запису, відтворення звуку і зображення</a></li><li class="sidemenu__item">
+                <a href="/kved/47.51" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля текстильними товарами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.52" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля залізними виробами, будівельними матеріалами та санітарно-технічними виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.53" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля килимами, килимовими виробами, покриттям для стін і підлоги</a></li><li class="sidemenu__item">
+                <a href="/kved/47.54" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля побутовими електротоварами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.59" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля меблями, освітлювальними приладами та іншими товарами для дому</a></li><li class="sidemenu__item">
+                <a href="/kved/47.61" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля книгами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.62" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля газетами та канцелярськими товарами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.63" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля аудіо- та відеозаписами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.64" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля спортивним інвентарем у спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.65" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля іграми та іграшками в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.71" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля одягом у спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.72" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля взуттям та шкіряними виробами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.73" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля фармацевтичними товарами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.74" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля медичними та ортопедичними товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.75" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля косметичними товарами та туалетними приналежностями</a></li><li class="sidemenu__item">
+                <a href="/kved/47.76" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля квітами, рослинами, насінням, добривами, домашніми тваринами та кормами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.77" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля годинниками та ювелірними виробами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.78" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля невикористовуваними товарами в спеціалізованих магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.79" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля уживаними товарами в магазинах</a></li><li class="sidemenu__item">
+                <a href="/kved/47.81" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля з лотків та на ринках продуктами харчування, напоями та тютюновими виробами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.82" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля з лотків та на ринках одягом і взуттям</a></li><li class="sidemenu__item">
+                <a href="/kved/47.89" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля з лотків та на ринках іншими товарами</a></li><li class="sidemenu__item">
+                <a href="/kved/47.91" class="sidemenu__item-link" data-sek="G">Роздрібна торгівля, яка здійснюється фірмами поштового замовлення або через Інтернет</a></li><li class="sidemenu__item">
+                <a href="/kved/47.99" class="sidemenu__item-link" data-sek="G">Інші види роздрібної торгівлі поза магазинами</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="H"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_transport"></use></svg>Транспорт </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="49">Наземний і трубопровідний транспорт</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/49.10" class="sidemenu__item-link" data-sek="H">Пасажирський залізничний транспорт міжміського сполучення</a></li><li class="sidemenu__item">
+                <a href="/kved/49.20" class="sidemenu__item-link" data-sek="H">Вантажний залізничний транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/49.31" class="sidemenu__item-link" data-sek="H">Пасажирський наземний транспорт міського та приміського сполучення</a></li><li class="sidemenu__item">
+                <a href="/kved/49.32" class="sidemenu__item-link" data-sek="H">Надання послуг таксі</a></li><li class="sidemenu__item">
+                <a href="/kved/49.39" class="sidemenu__item-link" data-sek="H">Інший пасажирський наземний транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/49.41" class="sidemenu__item-link" data-sek="H">Вантажний автомобільний транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/49.42" class="sidemenu__item-link" data-sek="H">Надання послуг з перевезення речей</a></li><li class="sidemenu__item">
+                <a href="/kved/49.50" class="sidemenu__item-link" data-sek="H">Трубопровідний транспорт</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="50">Водний транспорт</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/50.10" class="sidemenu__item-link" data-sek="H">Пасажирський морський транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/50.20" class="sidemenu__item-link" data-sek="H">Вантажний морський транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/50.30" class="sidemenu__item-link" data-sek="H">Пасажирський річковий транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/50.40" class="sidemenu__item-link" data-sek="H">Вантажний річковий транспорт</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="51">Авіаційний транспорт</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/51.10" class="sidemenu__item-link" data-sek="H">Пасажирський авіаційний транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/51.21" class="sidemenu__item-link" data-sek="H">Вантажний авіаційний транспорт</a></li><li class="sidemenu__item">
+                <a href="/kved/51.22" class="sidemenu__item-link" data-sek="H">Космічний транспорт</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="52">Складське господарство та допоміжна діяльність у сфері транспорту</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/52.10" class="sidemenu__item-link" data-sek="H">Складування</a></li><li class="sidemenu__item">
+                <a href="/kved/52.21" class="sidemenu__item-link" data-sek="H">Допоміжне обслуговування наземного транспорту</a></li><li class="sidemenu__item">
+                <a href="/kved/52.22" class="sidemenu__item-link" data-sek="H">Допоміжне обслуговування водного транспорту</a></li><li class="sidemenu__item">
+                <a href="/kved/52.23" class="sidemenu__item-link" data-sek="H">Допоміжне обслуговування авіаційного транспорту</a></li><li class="sidemenu__item">
+                <a href="/kved/52.24" class="sidemenu__item-link" data-sek="H">Транспортне оброблення вантажів</a></li><li class="sidemenu__item">
+                <a href="/kved/52.29" class="sidemenu__item-link" data-sek="H">Допоміжна діяльність у сфері транспорту</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="53">Поштова та кур’єрська діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/53.10" class="sidemenu__item-link" data-sek="H">Діяльність національної пошти</a></li><li class="sidemenu__item">
+                <a href="/kved/53.20" class="sidemenu__item-link" data-sek="H">Поштова та кур’єрська діяльність</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="I"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_restorany"></use></svg>Готелі, ресторани </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="55">Тимчасове розміщування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/55.10" class="sidemenu__item-link" data-sek="I">Діяльність готелів і подібних засобів тимчасового розміщення</a></li><li class="sidemenu__item">
+                <a href="/kved/55.20" class="sidemenu__item-link" data-sek="I">Діяльність засобів розміщення на період відпустки та іншого тимчасового проживання</a></li><li class="sidemenu__item">
+                <a href="/kved/55.30" class="sidemenu__item-link" data-sek="I">Надання місць кемпінгами та стоянками для житлових автофургонів і причепів</a></li><li class="sidemenu__item">
+                <a href="/kved/55.90" class="sidemenu__item-link" data-sek="I">Діяльність інших засобів тимчасового розміщення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="56">Діяльність із забезпечення стравами та напоями</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/56.10" class="sidemenu__item-link" data-sek="I">Ресторани, надання послуг харчування</a></li><li class="sidemenu__item">
+                <a href="/kved/56.21" class="sidemenu__item-link" data-sek="I">Виробництво готових страв для подій</a></li><li class="sidemenu__item">
+                <a href="/kved/56.29" class="sidemenu__item-link" data-sek="I">Виробництво інших готових страв</a></li><li class="sidemenu__item">
+                <a href="/kved/56.30" class="sidemenu__item-link" data-sek="I">Обслуговування напоями</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="J"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_telekomun"></use></svg>Телекомунікації </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="58">Видавнича діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/58.11" class="sidemenu__item-link" data-sek="J">Видання книг</a></li><li class="sidemenu__item">
+                <a href="/kved/58.12" class="sidemenu__item-link" data-sek="J">Видання довідників і каталогів</a></li><li class="sidemenu__item">
+                <a href="/kved/58.13" class="sidemenu__item-link" data-sek="J">Видання газет</a></li><li class="sidemenu__item">
+                <a href="/kved/58.14" class="sidemenu__item-link" data-sek="J">Видання журналів та періодичних видань</a></li><li class="sidemenu__item">
+                <a href="/kved/58.19" class="sidemenu__item-link" data-sek="J">Інші види видавничої діяльності</a></li><li class="sidemenu__item">
+                <a href="/kved/58.21" class="sidemenu__item-link" data-sek="J">Видання комп’ютерних ігор</a></li><li class="sidemenu__item">
+                <a href="/kved/58.29" class="sidemenu__item-link" data-sek="J">Видання іншого програмного забезпечення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="59">Виробництво кіно- та відеофільмів, телевізійних програм, видання звукозаписів</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/59.11" class="sidemenu__item-link" data-sek="J">Виробництво кіно- та відеофільмів, телевізійних програм</a></li><li class="sidemenu__item">
+                <a href="/kved/59.12" class="sidemenu__item-link" data-sek="J">Компонування кіно- та відеофільмів, телевізійних програм</a></li><li class="sidemenu__item">
+                <a href="/kved/59.13" class="sidemenu__item-link" data-sek="J">Розповсюдження кіно- та відеофільмів, телевізійних програм</a></li><li class="sidemenu__item">
+                <a href="/kved/59.14" class="sidemenu__item-link" data-sek="J">Демонстрація кінофільмів</a></li><li class="sidemenu__item">
+                <a href="/kved/59.20" class="sidemenu__item-link" data-sek="J">Видання звукозаписів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="60">Діяльність у сфері радіомовлення та телевізійного мовлення</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/60.10" class="sidemenu__item-link" data-sek="J">Діяльність у сфері радіомовлення</a></li><li class="sidemenu__item">
+                <a href="/kved/60.20" class="sidemenu__item-link" data-sek="J">Діяльність у сфері телевізійного мовлення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="61">Телекомунікації (електрозв’язок)</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/61.10" class="sidemenu__item-link" data-sek="J">Діяльність у сфері проводового електрозв’язку</a></li><li class="sidemenu__item">
+                <a href="/kved/61.20" class="sidemenu__item-link" data-sek="J">Діяльність в сфері бездротового електрозв’язку</a></li><li class="sidemenu__item">
+                <a href="/kved/61.30" class="sidemenu__item-link" data-sek="J">Діяльність у сфері супутникового електрозв’язку</a></li><li class="sidemenu__item">
+                <a href="/kved/61.90" class="sidemenu__item-link" data-sek="J">Діяльність у сфері електрозв’язку</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="62">Комп’ютерне програмування, консультування та пов’язана з ними діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/62.01" class="sidemenu__item-link" data-sek="J">Комп’ютерне програмування</a></li><li class="sidemenu__item">
+                <a href="/kved/62.02" class="sidemenu__item-link" data-sek="J">Консультації з питань інформатизації</a></li><li class="sidemenu__item">
+                <a href="/kved/62.03" class="sidemenu__item-link" data-sek="J">Діяльність з управління комп’ютерним обладнанням</a></li><li class="sidemenu__item">
+                <a href="/kved/62.09" class="sidemenu__item-link" data-sek="J">Діяльність у сфері інформаційних технологій і комп’ютерних систем</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="63">Надання інформаційних послуг</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/63.11" class="sidemenu__item-link" data-sek="J">Обробка даних, розміщення інформації на веб-вузлах</a></li><li class="sidemenu__item">
+                <a href="/kved/63.12" class="sidemenu__item-link" data-sek="J">Веб-портали</a></li><li class="sidemenu__item">
+                <a href="/kved/63.91" class="sidemenu__item-link" data-sek="J">Діяльність інформаційних агентств</a></li><li class="sidemenu__item">
+                <a href="/kved/63.99" class="sidemenu__item-link" data-sek="J">Надання інших інформаційних послуг</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="K"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_fynasy"></use></svg>Фінанси, страхування </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="64">Надання фінансових послуг, крім страхування та пенсійного забезпечення</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/64.11" class="sidemenu__item-link" data-sek="K">Діяльність центрального банку</a></li><li class="sidemenu__item">
+                <a href="/kved/64.19" class="sidemenu__item-link" data-sek="K">Інше грошове посередництво</a></li><li class="sidemenu__item">
+                <a href="/kved/64.20" class="sidemenu__item-link" data-sek="K">Діяльність холдингових компаній</a></li><li class="sidemenu__item">
+                <a href="/kved/64.30" class="sidemenu__item-link" data-sek="K">Трасти, фонди та подібні фінансові суб’єкти</a></li><li class="sidemenu__item">
+                <a href="/kved/64.91" class="sidemenu__item-link" data-sek="K">Фінансовий лізинг</a></li><li class="sidemenu__item">
+                <a href="/kved/64.92" class="sidemenu__item-link" data-sek="K">Інші види кредитування</a></li><li class="sidemenu__item">
+                <a href="/kved/64.99" class="sidemenu__item-link" data-sek="K">Надання інших фінансових послуг</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="65">Страхування, перестрахування та недержавне пенсійне забезпечення, крім обов’язкового соціального страхування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/65.11" class="sidemenu__item-link" data-sek="K">Страхування життя</a></li><li class="sidemenu__item">
+                <a href="/kved/65.12" class="sidemenu__item-link" data-sek="K">Інші види страхування, крім страхування життя</a></li><li class="sidemenu__item">
+                <a href="/kved/65.20" class="sidemenu__item-link" data-sek="K">Перестрахування</a></li><li class="sidemenu__item">
+                <a href="/kved/65.30" class="sidemenu__item-link" data-sek="K">Недержавне пенсійне забезпечення</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="66">Допоміжна діяльність у сферах фінансових послуг і страхування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/66.11" class="sidemenu__item-link" data-sek="K">Управління фінансовими ринками</a></li><li class="sidemenu__item">
+                <a href="/kved/66.12" class="sidemenu__item-link" data-sek="K">Посередництво за договорами по цінних паперах або товарах</a></li><li class="sidemenu__item">
+                <a href="/kved/66.19" class="sidemenu__item-link" data-sek="K">Допоміжна діяльність у сфері фінансових послуг</a></li><li class="sidemenu__item">
+                <a href="/kved/66.21" class="sidemenu__item-link" data-sek="K">Оцінка ризиків і збитків</a></li><li class="sidemenu__item">
+                <a href="/kved/66.22" class="sidemenu__item-link" data-sek="K">Діяльність страхових агентів і брокерів</a></li><li class="sidemenu__item">
+                <a href="/kved/66.29" class="sidemenu__item-link" data-sek="K">Допоміжна діяльність у сфері страхування та пенсійного забезпечення</a></li><li class="sidemenu__item">
+                <a href="/kved/66.30" class="sidemenu__item-link" data-sek="K">Управління фондами</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="L"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_neruch"></use></svg>Нерухомість </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="68">Операції з нерухомим майном</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/68.10" class="sidemenu__item-link" data-sek="L">Купівля та продаж власного нерухомого майна</a></li><li class="sidemenu__item">
+                <a href="/kved/68.20" class="sidemenu__item-link" data-sek="L">Надання в оренду та експлуатацію власного чи орендованого майна</a></li><li class="sidemenu__item">
+                <a href="/kved/68.31" class="sidemenu__item-link" data-sek="L">Агентства нерухомості</a></li><li class="sidemenu__item">
+                <a href="/kved/68.32" class="sidemenu__item-link" data-sek="L">Управління нерухомим майном за винагороду або на основі контракту</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="M"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_nauka"></use></svg>Наукова та технічна діяльність </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="69">Діяльність у сферах права та бухгалтерського обліку</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/69.10" class="sidemenu__item-link" data-sek="M">Діяльність у сфері права</a></li><li class="sidemenu__item">
+                <a href="/kved/69.20" class="sidemenu__item-link" data-sek="M">Діяльність у сфері бухгалтерського обліку та консультації з питань оподаткування</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="70">Діяльність головних управлінь (хед-офісів); консультування з питань керування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/70.10" class="sidemenu__item-link" data-sek="M">Діяльність головних управлінь (хед-офісів)</a></li><li class="sidemenu__item">
+                <a href="/kved/70.21" class="sidemenu__item-link" data-sek="M">Діяльність у сфері зв’язків з громадськістю</a></li><li class="sidemenu__item">
+                <a href="/kved/70.22" class="sidemenu__item-link" data-sek="M">Консультування з питань комерційної діяльності та управління</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="71">Діяльність у сферах архітектури та інжинірингу; технічні випробування та дослідження</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/71.11" class="sidemenu__item-link" data-sek="M">Діяльність в галузі архітектури</a></li><li class="sidemenu__item">
+                <a href="/kved/71.12" class="sidemenu__item-link" data-sek="M">Діяльність у сфері інжинірингу, геології та геодезії</a></li><li class="sidemenu__item">
+                <a href="/kved/71.20" class="sidemenu__item-link" data-sek="M">Технічні випробування та дослідження</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="72">Наукові дослідження та розробки</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/72.11" class="sidemenu__item-link" data-sek="M">Дослідження й експериментальні розробки в галузі біотехнологій</a></li><li class="sidemenu__item">
+                <a href="/kved/72.19" class="sidemenu__item-link" data-sek="M">Дослідження й експериментальні розробки в галузі інших природничих і технічних наук</a></li><li class="sidemenu__item">
+                <a href="/kved/72.20" class="sidemenu__item-link" data-sek="M">Дослідження й експериментальні розробки в галузі суспільних і гуманітарних наук</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="73">Рекламна діяльність і дослідження кон’юнктури ринку</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/73.11" class="sidemenu__item-link" data-sek="M">Рекламні агентства</a></li><li class="sidemenu__item">
+                <a href="/kved/73.12" class="sidemenu__item-link" data-sek="M">Посередництво в розміщенні реклами в засобах масової інформації</a></li><li class="sidemenu__item">
+                <a href="/kved/73.20" class="sidemenu__item-link" data-sek="M">Дослідження кон’юнктури ринку та виявлення громадської думки</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="74">Професійна, наукова та технічна діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/74.10" class="sidemenu__item-link" data-sek="M">Спеціалізована діяльність по дизайну</a></li><li class="sidemenu__item">
+                <a href="/kved/74.20" class="sidemenu__item-link" data-sek="M">Діяльність в області фотографії</a></li><li class="sidemenu__item">
+                <a href="/kved/74.30" class="sidemenu__item-link" data-sek="M">Надання послуг перекладу</a></li><li class="sidemenu__item">
+                <a href="/kved/74.90" class="sidemenu__item-link" data-sek="M">Професійна, наукова та технічна діяльність</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="75">Ветеринарна діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/75.00" class="sidemenu__item-link" data-sek="M">Ветеринарна діяльність</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="N"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_obslug"></use></svg>Обслуговування </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="77">Оренда, прокат і лізинг</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/77.11" class="sidemenu__item-link" data-sek="N">Надання в оренду автомобілів і легкових автотранспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/77.12" class="sidemenu__item-link" data-sek="N">Надання в оренду вантажних автомобілів</a></li><li class="sidemenu__item">
+                <a href="/kved/77.21" class="sidemenu__item-link" data-sek="N">Прокат товарів для спорту та відпочинку</a></li><li class="sidemenu__item">
+                <a href="/kved/77.22" class="sidemenu__item-link" data-sek="N">Прокат відеозаписів і дисків</a></li><li class="sidemenu__item">
+                <a href="/kved/77.29" class="sidemenu__item-link" data-sek="N">Прокат інших побутових виробів та предметів особистого вжитку</a></li><li class="sidemenu__item">
+                <a href="/kved/77.31" class="sidemenu__item-link" data-sek="N">Надання в оренду сільськогосподарських машин і устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/77.32" class="sidemenu__item-link" data-sek="N">Надання в оренду будівельних машин і устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/77.33" class="sidemenu__item-link" data-sek="N">Надання в оренду офісних машин і устаткування</a></li><li class="sidemenu__item">
+                <a href="/kved/77.34" class="sidemenu__item-link" data-sek="N">Надання в оренду водних транспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/77.35" class="sidemenu__item-link" data-sek="N">Надання в оренду повітряних транспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/77.39" class="sidemenu__item-link" data-sek="N">Надання в оренду інших машин, устаткування і товарів</a></li><li class="sidemenu__item">
+                <a href="/kved/77.40" class="sidemenu__item-link" data-sek="N">Лізинг інтелектуальної власності та подібних продуктів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="78">Діяльність із працевлаштування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/78.10" class="sidemenu__item-link" data-sek="N">Діяльність агентств з працевлаштування</a></li><li class="sidemenu__item">
+                <a href="/kved/78.20" class="sidemenu__item-link" data-sek="N">Діяльність агентств тимчасового працевлаштування</a></li><li class="sidemenu__item">
+                <a href="/kved/78.30" class="sidemenu__item-link" data-sek="N">Діяльність із забезпечення трудовими ресурсами</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="79">Діяльність туристичних агентств, туристичних операторів, надання інших послуг із бронювання та пов’язана з цим діяльність</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/79.11" class="sidemenu__item-link" data-sek="N">Діяльність туристичних агентств</a></li><li class="sidemenu__item">
+                <a href="/kved/79.12" class="sidemenu__item-link" data-sek="N">Діяльність туристичних операторів</a></li><li class="sidemenu__item">
+                <a href="/kved/79.90" class="sidemenu__item-link" data-sek="N">Надання інших послуг бронювання</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="80">Діяльність охоронних служб та проведення розслідувань</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/80.10" class="sidemenu__item-link" data-sek="N">Діяльність приватних охоронних служб</a></li><li class="sidemenu__item">
+                <a href="/kved/80.20" class="sidemenu__item-link" data-sek="N">Обслуговування систем безпеки</a></li><li class="sidemenu__item">
+                <a href="/kved/80.30" class="sidemenu__item-link" data-sek="N">Проведення розслідувань</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="81">Обслуговування будинків і територій</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/81.10" class="sidemenu__item-link" data-sek="N">Комплексне обслуговування об’єктів</a></li><li class="sidemenu__item">
+                <a href="/kved/81.21" class="sidemenu__item-link" data-sek="N">Генеральне прибирання будинків</a></li><li class="sidemenu__item">
+                <a href="/kved/81.22" class="sidemenu__item-link" data-sek="N">Діяльність із прибирання будинків і промислових об’єктів</a></li><li class="sidemenu__item">
+                <a href="/kved/81.29" class="sidemenu__item-link" data-sek="N">Інші види діяльності з прибирання</a></li><li class="sidemenu__item">
+                <a href="/kved/81.30" class="sidemenu__item-link" data-sek="N">Надання ландшафтних послуг</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="82">Адміністративна та допоміжна офісна діяльність, інші допоміжні комерційні послуги</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/82.11" class="sidemenu__item-link" data-sek="N">Надання комбінованих офісних адміністративних послуг</a></li><li class="sidemenu__item">
+                <a href="/kved/82.19" class="sidemenu__item-link" data-sek="N">Фотокопіювання, підготовка документів та допоміжна офісна діяльність</a></li><li class="sidemenu__item">
+                <a href="/kved/82.20" class="sidemenu__item-link" data-sek="N">Діяльність телефонних центрів</a></li><li class="sidemenu__item">
+                <a href="/kved/82.30" class="sidemenu__item-link" data-sek="N">Організація фірм конгресів і торговельних виставок</a></li><li class="sidemenu__item">
+                <a href="/kved/82.91" class="sidemenu__item-link" data-sek="N">Діяльність агентств зі стягування платежів і бюро кредитних історій</a></li><li class="sidemenu__item">
+                <a href="/kved/82.92" class="sidemenu__item-link" data-sek="N">Упаковка</a></li><li class="sidemenu__item">
+                <a href="/kved/82.99" class="sidemenu__item-link" data-sek="N">Надання інших допоміжних комерційних послуг</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="O"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_derg-uprav"></use></svg>Державне управління </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="84">Державне управління й оборона; обов’язкове соціальне страхування</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/84.11" class="sidemenu__item-link" data-sek="O">Державне управління загального характеру</a></li><li class="sidemenu__item">
+                <a href="/kved/84.12" class="sidemenu__item-link" data-sek="O">Регулювання у сферах охорони здоров’я, освіти, культури та інших соціальних сферах</a></li><li class="sidemenu__item">
+                <a href="/kved/84.13" class="sidemenu__item-link" data-sek="O">Регулювання та сприяння ефективному веденню економічної діяльності</a></li><li class="sidemenu__item">
+                <a href="/kved/84.21" class="sidemenu__item-link" data-sek="O">Міжнародна діяльність</a></li><li class="sidemenu__item">
+                <a href="/kved/84.22" class="sidemenu__item-link" data-sek="O">Діяльність у сфері оборони</a></li><li class="sidemenu__item">
+                <a href="/kved/84.23" class="sidemenu__item-link" data-sek="O">Діяльність у сфері юстиції та правосуддя</a></li><li class="sidemenu__item">
+                <a href="/kved/84.24" class="sidemenu__item-link" data-sek="O">Діяльність в сфері охорони громадського порядку та безпеки</a></li><li class="sidemenu__item">
+                <a href="/kved/84.25" class="sidemenu__item-link" data-sek="O">Діяльність пожежних служб</a></li><li class="sidemenu__item">
+                <a href="/kved/84.30" class="sidemenu__item-link" data-sek="O">Діяльність у сфері обов’язкового соціального страхування</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="P"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_osvita"></use></svg>Освіта </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="85">Освіта</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/85.10" class="sidemenu__item-link" data-sek="P">Дошкільна освіта</a></li><li class="sidemenu__item">
+                <a href="/kved/85.20" class="sidemenu__item-link" data-sek="P">Початкова освіта</a></li><li class="sidemenu__item">
+                <a href="/kved/85.31" class="sidemenu__item-link" data-sek="P">Загальна середня освіта</a></li><li class="sidemenu__item">
+                <a href="/kved/85.32" class="sidemenu__item-link" data-sek="P">Професійно-технічна освіта</a></li><li class="sidemenu__item">
+                <a href="/kved/85.41" class="sidemenu__item-link" data-sek="P">Професійно-технічна освіта на рівні вищого навчального закладу</a></li><li class="sidemenu__item">
+                <a href="/kved/85.42" class="sidemenu__item-link" data-sek="P">Вища освіта</a></li><li class="sidemenu__item">
+                <a href="/kved/85.51" class="sidemenu__item-link" data-sek="P">Освіта у сфері спорту та відпочинку</a></li><li class="sidemenu__item">
+                <a href="/kved/85.52" class="sidemenu__item-link" data-sek="P">Освіта в сфері культури</a></li><li class="sidemenu__item">
+                <a href="/kved/85.53" class="sidemenu__item-link" data-sek="P">Діяльність шкіл підготовки водіїв транспортних засобів</a></li><li class="sidemenu__item">
+                <a href="/kved/85.59" class="sidemenu__item-link" data-sek="P">Інші види освіти</a></li><li class="sidemenu__item">
+                <a href="/kved/85.60" class="sidemenu__item-link" data-sek="P">Допоміжна діяльність у сфері освіти</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="Q"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_zdorov"></use></svg>Охорона здоров’я </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="86">Охорона здоров’я</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/86.10" class="sidemenu__item-link" data-sek="Q">Діяльність лікувальних установ</a></li><li class="sidemenu__item">
+                <a href="/kved/86.21" class="sidemenu__item-link" data-sek="Q">Загальна медична практика</a></li><li class="sidemenu__item">
+                <a href="/kved/86.22" class="sidemenu__item-link" data-sek="Q">Спеціалізована медична практика</a></li><li class="sidemenu__item">
+                <a href="/kved/86.23" class="sidemenu__item-link" data-sek="Q">Стоматологічна практика</a></li><li class="sidemenu__item">
+                <a href="/kved/86.90" class="sidemenu__item-link" data-sek="Q">Діяльність у сфері охорони здоров’я</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="87">Надання послуг догляду із забезпеченням проживання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/87.10" class="sidemenu__item-link" data-sek="Q">Діяльність по догляду за хворими із забезпеченням проживання</a></li><li class="sidemenu__item">
+                <a href="/kved/87.20" class="sidemenu__item-link" data-sek="Q">Надання послуг догляду для осіб з розумовими вадами</a></li><li class="sidemenu__item">
+                <a href="/kved/87.30" class="sidemenu__item-link" data-sek="Q">Надання послуг догляду із забезпеченням проживання для людей похилого віку та інвалідів</a></li><li class="sidemenu__item">
+                <a href="/kved/87.90" class="sidemenu__item-link" data-sek="Q">Надання інших послуг догляду із забезпеченням проживання</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="88">Надання соціальної допомоги без забезпечення проживання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/88.10" class="sidemenu__item-link" data-sek="Q">Надання соціальної допомоги без забезпечення проживання для осіб похилого віку та інвалідів</a></li><li class="sidemenu__item">
+                <a href="/kved/88.91" class="sidemenu__item-link" data-sek="Q">Денний догляд за дітьми</a></li><li class="sidemenu__item">
+                <a href="/kved/88.99" class="sidemenu__item-link" data-sek="Q">Надання іншої соціальної допомоги без забезпечення проживання</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="R"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_mystectvo"></use></svg>Мистецтво, спорт, розваги </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="90">Діяльність у сфері творчості, мистецтва та розваг</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/90.01" class="sidemenu__item-link" data-sek="R">Театральна та концертна діяльність</a></li><li class="sidemenu__item">
+                <a href="/kved/90.02" class="sidemenu__item-link" data-sek="R">Діяльність з підтримки театральних і концертних заходів</a></li><li class="sidemenu__item">
+                <a href="/kved/90.03" class="sidemenu__item-link" data-sek="R">Індивідуальна творча діяльність</a></li><li class="sidemenu__item">
+                <a href="/kved/90.04" class="sidemenu__item-link" data-sek="R">Функціонування театральних і концертних залів</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="91">Функціювання бібліотек, архівів, музеїв та інших закладів культури</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/91.01" class="sidemenu__item-link" data-sek="R">Функціонування бібліотек і архівів</a></li><li class="sidemenu__item">
+                <a href="/kved/91.02" class="sidemenu__item-link" data-sek="R">Функціонування музеїв</a></li><li class="sidemenu__item">
+                <a href="/kved/91.03" class="sidemenu__item-link" data-sek="R">Діяльність з охорони і використання пам’яток історії</a></li><li class="sidemenu__item">
+                <a href="/kved/91.04" class="sidemenu__item-link" data-sek="R">Функціонування ботанічних садів, зоопарків та природних заповідників</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="92">Організування азартних ігор</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/92.00" class="sidemenu__item-link" data-sek="R">Організація фірм азартних ігор</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="93">Діяльність у сфері спорту, організування відпочинку та розваг</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/93.11" class="sidemenu__item-link" data-sek="R">Функціонування спортивних споруд</a></li><li class="sidemenu__item">
+                <a href="/kved/93.12" class="sidemenu__item-link" data-sek="R">Діяльність спортивних клубів</a></li><li class="sidemenu__item">
+                <a href="/kved/93.13" class="sidemenu__item-link" data-sek="R">Діяльність фітнес-центрів</a></li><li class="sidemenu__item">
+                <a href="/kved/93.19" class="sidemenu__item-link" data-sek="R">Діяльність у сфері спорту</a></li><li class="sidemenu__item">
+                <a href="/kved/93.21" class="sidemenu__item-link" data-sek="R">Функціонування атракціонів і тематичних парків</a></li><li class="sidemenu__item">
+                <a href="/kved/93.29" class="sidemenu__item-link" data-sek="R">Організація фірм інших видів відпочинку та розваг</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="S"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_poslugy"></use></svg>Послуги </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="94">Діяльність громадських організацій</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/94.11" class="sidemenu__item-link" data-sek="S">Діяльність організацій промисловців та підприємців</a></li><li class="sidemenu__item">
+                <a href="/kved/94.12" class="sidemenu__item-link" data-sek="S">Діяльність професійних організацій</a></li><li class="sidemenu__item">
+                <a href="/kved/94.20" class="sidemenu__item-link" data-sek="S">Діяльність професійних спілок</a></li><li class="sidemenu__item">
+                <a href="/kved/94.91" class="sidemenu__item-link" data-sek="S">Діяльність релігійних організацій</a></li><li class="sidemenu__item">
+                <a href="/kved/94.92" class="sidemenu__item-link" data-sek="S">Діяльність політичних організацій</a></li><li class="sidemenu__item">
+                <a href="/kved/94.99" class="sidemenu__item-link" data-sek="S">Діяльність інших громадських організацій</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="95">Ремонт комп’ютерів, побутових виробів і предметів особистого вжитку</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/95.11" class="sidemenu__item-link" data-sek="S">Ремонт комп’ютерів і периферійного обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/95.12" class="sidemenu__item-link" data-sek="S">Ремонт обладнання зв’язку</a></li><li class="sidemenu__item">
+                <a href="/kved/95.21" class="sidemenu__item-link" data-sek="S">Ремонт електронної апаратури побутового призначення</a></li><li class="sidemenu__item">
+                <a href="/kved/95.22" class="sidemenu__item-link" data-sek="S">Ремонт побутових приладів, домашнього та садового обладнання</a></li><li class="sidemenu__item">
+                <a href="/kved/95.23" class="sidemenu__item-link" data-sek="S">Ремонт взуття та шкіряних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/95.24" class="sidemenu__item-link" data-sek="S">Ремонт меблів і домашнього начиння</a></li><li class="sidemenu__item">
+                <a href="/kved/95.25" class="sidemenu__item-link" data-sek="S">Ремонт годинників та ювелірних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/95.29" class="sidemenu__item-link" data-sek="S">Ремонт інших побутових виробів та предметів особистого вжитку</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="96">Надання інших індивідуальних послуг</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/96.01" class="sidemenu__item-link" data-sek="S">Прання та хімічне чищення текстильних і хутряних виробів</a></li><li class="sidemenu__item">
+                <a href="/kved/96.02" class="sidemenu__item-link" data-sek="S">Послуги перукарень та салонів краси</a></li><li class="sidemenu__item">
+                <a href="/kved/96.03" class="sidemenu__item-link" data-sek="S">Організація фірм поховань та надання суміжних послуг</a></li><li class="sidemenu__item">
+                <a href="/kved/96.04" class="sidemenu__item-link" data-sek="S">Діяльність по забезпеченню фізичного комфорту</a></li><li class="sidemenu__item">
+                <a href="/kved/96.09" class="sidemenu__item-link" data-sek="S">Надання інших індивідуальних послуг</a></li></ul></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level1" data-sek="T"><svg class="ic" width="30px" height="30px"><use xlink:href="/svg-symbols.svg#kved_dom-hoz"></use></svg>Домашні господарства </a><ul class="sidemenu-level sidemenu-level2"><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="97">Діяльність домашніх господарств як роботодавців для домашньої прислуги</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/97.00" class="sidemenu__item-link" data-sek="T">Діяльність домашніх господарств як роботодавців для домашньої прислуги</a></li></ul></li><li class="sidemenu__item _active"><a class="sidemenu__item-link js-sidemenu-level2" data-sek="98">Діяльність домашніх господарств як виробників товарів та послуг для власного споживання</a><ul class="sidemenu-level sidemenu-level3"><li class="sidemenu__item">
+                <a href="/kved/98.10" class="sidemenu__item-link" data-sek="T">Діяльність домашніх господарств як виробників товарів для власного споживання</a></li><li class="sidemenu__item">
+                <a href="/kved/98.20" class="sidemenu__item-link" data-sek="T">Діяльність домашніх господарств як виробників послуг для власного споживання</a></li></ul></li></ul></li>

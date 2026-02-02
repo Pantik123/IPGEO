@@ -1,0 +1,73 @@
+using System;
+using System.Collections.Generic;
+using System.Net;
+using HtmlAgilityPack;
+using System.Text.RegularExpressions;
+using IpGeo.Models;
+using System.Xml;
+
+namespace IpGeo.ParserCore
+{
+    public class DataParser
+    {
+        public Data GetContactInfo(string url)
+        {
+            try
+            {
+                using (WebClient client = new WebClient())
+                {
+                    string htmlCode = client.DownloadString(url);
+                    HtmlAgilityPack.HtmlDocument htmlDocument = new HtmlAgilityPack.HtmlDocument(); // Используем полное имя HtmlAgilityPack.HtmlDocument
+                    htmlDocument.LoadHtml(htmlCode);
+
+                    // Пример: XPath для поиска контактного номера телефона
+                    HtmlNode phoneNode = htmlDocument.DocumentNode.SelectSingleNode("//div[@class='contact-phone']");
+                    string phoneNumber = phoneNode?.InnerText.Trim() ?? "Номер телефона не найден на странице.";
+
+                    // Используем регулярное выражение для поиска адресов электронной почты в тексте страницы
+                    string emailPattern = @"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,7}\b";
+                    List<string> emails = new List<string>();
+
+                    foreach (HtmlNode textNode in htmlDocument.DocumentNode.SelectNodes("//text()"))
+                    {
+                        string text = textNode.InnerText;
+                        MatchCollection emailMatches = Regex.Matches(text, emailPattern);
+
+                        foreach (Match match in emailMatches)
+                        {
+                            string email = match.Value;
+                            emails.Add(email);
+                        }
+                    }
+
+                    // Поиск адресов электронной почты в ссылках "mailto:"
+                    var mailtoLinks = htmlDocument.DocumentNode.SelectNodes("//a[starts-with(@href, 'mailto:')]");
+                    if (mailtoLinks != null)
+                    {
+                        foreach (HtmlNode linkNode in mailtoLinks)
+                        {
+                            string href = linkNode.GetAttributeValue("href", "");
+                            string email = href.Replace("mailto:", "").Trim();
+                            emails.Add(email);
+                        }
+                    }
+
+                    return new Data
+                    {
+                        PhoneNumber = phoneNumber,
+                        Emails = emails
+                    };
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Ошибка: " + ex.Message);
+                return new Data
+                {
+                    PhoneNumber = "",
+                    Emails = new List<string>()
+                };
+            }
+        }
+    }
+}

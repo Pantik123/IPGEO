@@ -1,0 +1,99 @@
+private async Task<ApiData> PerformAdditionalInfoQuery(string ipAddress)
+{
+    try
+    {
+        // Get additional information using your existing method
+        IpInfo ex_api = new IpInfo();
+        IpInfo_Data data_api = await ex_api.GetInform(ipAddress);
+
+        // Create a formatted result
+        string result = $"Additional Info: IP address - {data_api.ip}, City - {data_api.city}, Country - {data_api.country}, Geographic Coordinate - {data_api.x} {data_api.y}";
+
+        var apiData = new ApiData
+        {
+            city = data_api.city ?? "Unknown",
+            region = "Unknown",
+            country = data_api.country ?? "Unknown",
+        };
+
+        return apiData;
+    }
+    catch (Exception ex)
+    {
+        var apiDataError = new ApiData
+        {
+            city = "Error",
+            region = "Error",
+            country = "IPInfo API Error: " + ex.Message
+        };
+        return apiDataError;
+    }
+}
+
+using System;
+using System.Net;
+using OpenQA.Selenium;
+using IPinfo;
+using IPinfo.Models;
+using IpGeo.Models;
+using System.Text;
+using Newtonsoft.Json;
+using System.Threading.Tasks;
+
+
+
+    public class IpInfo
+    {
+        private System.ComponentModel.IContainer components = null;
+        private IWebDriver driver;
+
+        public async Task<IpInfo_Data> GetInform(string ipAddress)
+        {
+            try
+            {
+                // Запит
+                string token = "a8736fb069aad8";
+                IPinfoClient client = new IPinfoClient.Builder()
+                    .AccessToken(token)
+                    .Build();
+
+                // Making the API call
+                //string ip = "194.44.87.225"; // IP address
+                IPResponse ipResponse = await client.IPApi.GetDetailsAsync(ipAddress);
+
+                return new IpInfo_Data
+                {
+                    ip = ipResponse.IP,
+                    city = ipResponse.City,
+                    country = ipResponse.Country,
+                    x = ipResponse.Latitude,
+                    y = ipResponse.Longitude,
+                     
+                };
+            }
+            catch (Exception ex)
+            {
+                return null;
+
+            }
+        }
+
+        private static class JsonConvertExtensions
+        {
+            public static bool IsValidJson(string jsonString)
+            {
+                try
+                {
+                    // Пытаемся разобрать JSON-строку без выбрасывания исключения
+                    _ = JsonConvert.DeserializeObject(jsonString);
+                    return true;
+                }
+                catch
+                {
+                    return false;
+                }
+            }
+        }
+    }
+
+
